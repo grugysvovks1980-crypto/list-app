@@ -6,3 +6,5 @@ def add_item(item):
 
 def get_items():
     return my_list
+
+    
